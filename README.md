@@ -21,7 +21,7 @@
 - 🔭 **Building:** Secure backend services and carrier integrations for **ULS.ai** (Logistics Control Tower).
 - 🔐 **Security:** Implementing encryption-at-rest and access controls for sensitive shipment and customer data.
 - 🔗 **Integration:** Designing idempotent ERP webhook pipelines and REST APIs in **.NET**.
-- 🤝 **Client Service:** Serving as the technical contact for **ConnectShip warehouse operations** (CPTE Certified), resolving integration tickets.
+- 🤝 **Client Service:** Serving as the technical contact for **ConnectShip warehouse operations** (ConnectShip CPTE Candidate), resolving integration tickets.
 - 🧠 **AI Engineering:** Transitioning into ML/RAG pipelines via DataTalksClub Zoomcamp (LangChain, pgvector).
 - ⚡ **Philosophy:** First-principles problem solving · Clean architecture · AI-augmented velocity (Claude Code)
 

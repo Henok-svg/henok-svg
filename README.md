@@ -1,72 +1,76 @@
 # Henok Sisay
 
-**Backend Engineer & ML/AI Engineer** · Addis Ababa, Ethiopia 🇪🇹 · Software Engineer
+**Backend & Supply Chain Systems Engineer · Operations Research · ML Engineer** · Addis Ababa, Ethiopia
 
-## 👤 About Me
+**Research interests:** freight and network optimization under uncertainty · stochastic supply
+chain models · interpretable decision support for logistics
 
-- **Name:** Henok Sisay
-- **Role:** Backend Engineer & ML/AI Engineer
-- **Location:** Addis Ababa, Ethiopia 🇪🇹
-- **Education:** BSc Computer Science @ Addis Ababa University (2022–2025)
-- **Current Focus:** Building secure logistics integrations at AdilasTech (ULS.ai)
-- **Core Expertise:**
-  - Scalable Backend Systems (.NET, Go, Node.js)
-  - Enterprise Integration (ERP Webhooks, Carrier APIs)
-  - Backend Security & Encryption-at-Rest
-  - Certified ConnectShip CPTE (Client Service & Warehousing)
-  - ML & RAG Pipelines (PyTorch, PySpark, LangChain, pgvector)
+## Current work
 
-## 🎯 Current Focus
+**Industry: AdilasTech (ULS.ai)**, May 2026 – present
+- Carrier integrations across 12 North American LTL, truckload and cross-border parcel carriers
+  and two multi-carrier shipping engines: rating, booking, tracking and voids.
+- Shipment- and parcel-level constraint validation: dangerous goods based on 49 CFR, IATA DGR
+  and Canada TDG (ground vs. air), COD, multi-party billing, accessorial and handling-unit rules.
+- Concurrent rate shopping with per-carrier deadlines, and carrier behaviour checked against the
+  published specifications through sandbox probes.
+- Security: field-level encryption of sensitive configuration, credential masking, and
+  role-based restrictions on sensitive shipping actions.
 
-- 🔭 **Building:** Secure backend services and carrier integrations for **ULS.ai** (Logistics Control Tower).
-- 🔐 **Security:** Implementing encryption-at-rest and access controls for sensitive shipment and customer data.
-- 🔗 **Integration:** Designing idempotent ERP webhook pipelines and REST APIs in **.NET**.
-- 🤝 **Client Service:** Serving as the technical contact for **ConnectShip warehouse operations** (ConnectShip CPTE Candidate), resolving integration tickets.
-- 🧠 **AI Engineering:** Transitioning into ML/RAG pipelines via DataTalksClub Zoomcamp (LangChain, pgvector).
-- ⚡ **Philosophy:** First-principles problem solving · Clean architecture · AI-augmented velocity (Claude Code)
+<sub>Employer code and integration details are confidential; this describes the work only at an
+abstract level.</sub>
 
-## 💼 Projects
+**Research: [Multi-Carrier Freight Optimizer](https://github.com/Henok-svg/multi-carrier-freight-optimizer)**
+- Daily freight consolidation as a mixed-integer program (OR-Tools + SCIP): one eligible
+  carrier-mode per order, fixed dispatch fees, and weight and pallet capacity.
+- Against a per-order greedy baseline on 120 synthetic instances: **0–7.2% mean cost savings**,
+  coming only from fixed dispatch fees and binding capacity. With no fees and loose capacity,
+  greedy is already optimal.
+- Next: scaling to 1,000+ orders, cost vs. transit time, and uncertain transit times.
 
-**Enterprise Logistics Backend (ULS.ai @ AdilasTech)**
-- **Carrier Integration:** Engineered API connectivity for third-party logistics providers, including ConnectShip workflows.
-- **Secure Webhooks:** Built idempotent ERP integration pipelines with HMAC signature verification.
-- **Security-at-Rest:** Implemented AES-GCM encryption for sensitive shipment records.
-- **Client Support:** Acted as technical contact resolving warehouse shipping tickets under CPTE standards.
-- **Stack:** .NET · C# · SQL · REST APIs · Webhooks · ConnectShip Toolkit
+---
 
-**ERP Webhook Receiver** *(Open Source)*
-- **Production-Minded Reference:** Built a public .NET 8 webhook receiver demonstrating secure ERP integration patterns.
-- **Threat Mitigation:** Implemented HMAC-SHA256 signature verification with constant-time comparison to prevent timing attacks.
-- **Data Integrity:** Enforced idempotency via unique event IDs and encrypted payload persistence.
-- **Stack:** .NET 8 · C# · HMAC-SHA256 · AES-GCM · xUnit
-- 🔗 [Repo: henok-svg/erp-webhook-receiver](https://github.com/Henok-svg/ERP_Webhook_Receiver)
+## Selected projects
 
-**Explainable Recommender Systems** *(ML / Interpretability)*
-- **Model Transparency:** Developed a movie recommendation system using SHAP values to explain *why* recommendations are made.
-- **Trustworthy AI:** Bridging classical ML interpretability with current work in trustworthy RAG (Retrieval-Augmented Generation) pipelines.
-- **Stack:** Python · PyTorch · SHAP · Jupyter Notebook
+| Project | What it shows | Stack |
+|---|---|---|
+| [**Multi-Carrier Freight Optimizer**](https://github.com/Henok-svg/multi-carrier-freight-optimizer) | MILP formulation, greedy baseline, independent solution checker, benchmark and shadow prices | Python · OR-Tools · pytest |
+| [**Explainable Movie Recommendations**](https://github.com/Henok-svg/explainable-recommender-shap) | SVD vs. a transparent genre model vs. popularity on MovieLens 100K; random and chronological evaluation; SHAP explanations and their limits | Python · Surprise · SHAP |
+| [**ERP Webhook Receiver**](https://github.com/Henok-svg/ERP_Webhook_Receiver) | Reference webhook service: HMAC-SHA256 with constant-time comparison, idempotent event store, AES-GCM at rest | .NET 8 · C# · xUnit |
+| [**Duel: Real-Time 1v1 Trivia**](https://github.com/Henok-svg/Real-Time-1v1-Trivia) | Server-authoritative game state, reconnection grace window, documented trade-offs | TypeScript · React · Socket.IO |
+| [**DataTalksClub Machine Learning Zoomcamp**](https://github.com/Henok-svg/zoomcamp_notes) | Hands-on ML Engineering, Learning in public: DataTalksClub Machine Learning Zoomcamp (in progress) | Python · Docker · Pandas · PyTorch |
 
-**DataTalksClub Machine Learning Zoomcamp** *(Learning in Public)*
-- **Hands-on ML Engineering:** Covering regression, classification, decision trees, deep learning, serverless inference, Kubernetes, and a capstone project.
-- **Stack:** Docker · Pandas · PyTorch · Python
-- 🔗 [Repo: henok-svg/zoomcamp-notes](https://github.com/henok-svg/zoomcamp_notes)
+---
 
-## 🛠️ Tech Stack
+## Education
 
+**B.Sc. Computer Science, Addis Ababa University** (2021 – 2025), Graduated with Distinction
+Probability Theory (A) · Statistics (A) · Applied Numerical Analysis (A) · Linear Algebra
+
+**Training:** ConnectShip CPTE (candidate, 2026) · DataTalksClub ML Zoomcamp (in progress)
+
+---
+
+## Tools
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![OR-Tools](https://img.shields.io/badge/-OR--Tools-4285F4?style=flat&logo=google&logoColor=white)
 ![.NET](https://img.shields.io/badge/-.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=csharp&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![REST APIs](https://img.shields.io/badge/-REST%20APIs-005571?style=flat&logo=fastapi&logoColor=white)
+![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![ConnectShip](https://img.shields.io/badge/-ConnectShip-005EA2?style=flat&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+![REST APIs](https://img.shields.io/badge/-REST%20APIs-005571?style=flat&logo=fastapi&logoColor=white)
 
-### 🔗 Connect
+---
 
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat&logo=netlify&logoColor=white)](https://henoksportfolio1.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/henok-sisay-3647ab295/)
+## Contact
+
 [![Email](https://img.shields.io/badge/-Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:admassuhenok123@gmail.com)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/henok-svg)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/henok-sisay-3647ab295/)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat&logo=netlify&logoColor=white)](https://henoksportfolio1.netlify.app/)
 
-*"First principles. Secure by default. Built for scale."*
+
+

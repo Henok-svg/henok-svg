@@ -21,12 +21,9 @@ chain models · interpretable decision support for logistics
 abstract level.</sub>
 
 **Research: [Multi-Carrier Freight Optimizer](https://github.com/Henok-svg/multi-carrier-freight-optimizer)**
-- Daily freight consolidation as a mixed-integer program (OR-Tools + SCIP): one eligible
-  carrier-mode per order, fixed dispatch fees, and weight and pallet capacity.
-- Against a per-order greedy baseline on 120 synthetic instances: **0–7.2% mean cost savings**,
-  coming only from fixed dispatch fees and binding capacity. With no fees and loose capacity,
-  greedy is already optimal.
-- Next: scaling to 1,000+ orders, cost vs. transit time, and uncertain transit times.
+- Formulated daily multi-carrier consolidation as a fixed-charge MILP with hazmat eligibility, delivery deadlines and capacity; pre-filtering of infeasible options and tight linking constraints; reports best bound and gap.
+- Validated with an independent plan checker, exhaustive search on small instances and 135 automated tests with CI.
+- Benchmarked against a capacity-aware greedy baseline over 120 synthetic runs: never worse, with savings of 0% to about 7% depending on fixed-fee level and capacity tightness (0.2% to 1.8% at base fees). Computed capacity shadow prices by fix-and-resolve LP.
 
 ---
 
